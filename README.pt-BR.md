@@ -73,6 +73,10 @@ São duas tarefas agendadas: uma roda como SYSTEM e restaura a saída; a outra r
 
 Eles contêm os nomes dos seus dispositivos de som. Leia antes de compartilhar.
 
+## Créditos
+
+Criado por Gleydson Nunes, que encontrou o problema, definiu as regras e testou no equipamento real. O código e a documentação foram escritos com o [Claude](https://claude.ai), da Anthropic.
+
 ## Licença
 
 [MIT](LICENSE), de Gleydson Nunes. Use, modifique e compartilhe à vontade, mantendo o aviso de autoria.

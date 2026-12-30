@@ -81,6 +81,10 @@ They contain the names of your audio devices. Read them before sharing.
 powershell -ExecutionPolicy Bypass -File tests\Run-Tests.ps1
 ```
 
+## Credits
+
+Created by Gleydson Nunes, who found the problem, set the rules and tested it on real hardware. The code and the docs were written with [Claude](https://claude.ai), by Anthropic.
+
 ## License
 
 [MIT](LICENSE), by Gleydson Nunes. Use, change and share it freely, keeping the copyright notice.
